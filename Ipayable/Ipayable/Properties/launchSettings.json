@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Ipayable": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
